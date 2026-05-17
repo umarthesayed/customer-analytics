@@ -1,0 +1,15 @@
+# Generated output files
+data_raw.csv
+data_processed.csv
+insight1.txt
+insight2.txt
+insight3.txt
+summary_plot.png
+heatmap_plot.png
+clusters.txt
+results/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
